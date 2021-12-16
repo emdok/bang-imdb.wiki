@@ -10,6 +10,9 @@ Project Mock-Up: https://www.figma.com/file/GrwWXYHW0TSdVeYR45UYiC/Team-4-%7C-Pr
 * Chris
 
 ## Front End:
+### Colors:
+* Primary |  Hex - 192841
+* Secondary | Hex - 2e5d78
 
 ## Back End:
 
