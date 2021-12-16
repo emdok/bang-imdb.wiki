@@ -1,6 +1,8 @@
 # Welcome to the not-imdb wiki!
 Link to Project Technical Design Doc: https://docs.google.com/document/d/1EBFntypLuMHvZMB5fNRxg7HnFy3c3OQF2OPdobUv-xk/edit# 
 
+Project Mock-Up: https://www.figma.com/file/GrwWXYHW0TSdVeYR45UYiC/Team-4-%7C-Project-One-%7C-Mock-Up?node-id=12%3A35
+
 ## Team Members:
 * Doug
 * Heather
