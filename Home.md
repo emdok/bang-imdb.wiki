@@ -1,4 +1,5 @@
 # Welcome to the not-imdb wiki!
+Link to Project Technical Design Doc: https://docs.google.com/document/d/1EBFntypLuMHvZMB5fNRxg7HnFy3c3OQF2OPdobUv-xk/edit# 
 
 ## Team Members:
 * Doug
