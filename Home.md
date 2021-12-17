@@ -20,7 +20,7 @@ Project Mock-Up: https://www.figma.com/file/GrwWXYHW0TSdVeYR45UYiC/Team-4-%7C-Pr
 
 1. To begin work, pull down `Main`
 2. Create a feature branch off of `Main` to begin working on your new feature
-3. Feature Branch Naming convention: feature/ticket-number-description
+3. Feature Branch Naming convention: `feature/ticket-number-description`
 4. Once your feature is ready or review, checkout `Main`, pull down the latest changes from `Main`
 5. Next, checkout your `feature branch` then merge in Main to ensure you're branch is up to date with `Main`
 6. If no merge conflicts, Push your changes to Github from your `Feature Branch`
